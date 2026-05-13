@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/shreyas/Developer/dsa/cpp/main'
+relocations:     []
+...
